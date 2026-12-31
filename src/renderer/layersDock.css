@@ -1,0 +1,95 @@
+/* Desktop workspace: a shared alignment grid, a rail entry for layers, and a dock that never sits on top of the canvas. */
+html .app:not(.phone) {
+  --vs-work-edge:16px;
+  --vs-work-gap:12px;
+  --vs-work-rail:48px;
+  --vs-layer-start:calc(var(--vs-work-edge) + var(--vs-work-rail) + var(--vs-work-gap));
+  --vs-layer-width:clamp(264px,26vw,344px);
+  --vs-layer-stage:calc(var(--vs-layer-start) + var(--vs-layer-width) + var(--vs-work-gap));
+}
+html body .app:not(.phone) .web-rail {
+  left:var(--vs-work-edge)!important;top:var(--vs-work-edge)!important;
+  width:var(--vs-work-rail)!important;box-sizing:border-box;align-items:center;
+  padding:4px!important;gap:3px!important;margin:0!important;
+}
+html body .app:not(.phone) .web-rail > button,
+html body .app:not(.phone) .web-rail > .web-fly-wrap > button {
+  width:38px!important;height:38px!important;min-width:0!important;min-height:0;
+  display:grid;place-items:center;flex:none;margin:0!important;padding:0!important;
+}
+html body .app:not(.phone) .web-rail > .web-fly-wrap{width:38px}
+html body .app:not(.phone):has(.web-rail) .navbar,
+html body .app:not(.phone):has(.web-rail) .body:has(.sidebar) .navbar {
+  top:var(--vs-work-edge)!important;left:var(--vs-layer-start)!important;
+  min-height:48px;height:48px;box-sizing:border-box;
+}
+html body .app:not(.phone) .web-right {top:var(--vs-work-edge)!important;right:var(--vs-work-edge)!important;bottom:var(--vs-work-edge)!important;padding:0!important;gap:8px}
+html body .app:not(.phone):has(.web-rail) .sidebar:not(:has(.quiz-panel)),
+html body .app:not(.phone):has(.web-rail) .tools-wrap {left:var(--vs-layer-start)!important;top:calc(var(--vs-work-edge) + 48px + var(--vs-work-gap))!important}
+.web-rail .web-layers-fab.on{color:var(--accent)}
+.web-layers-dock {
+  position:fixed!important;z-index:8;display:flex;flex-direction:column;box-sizing:border-box;
+  top:var(--vs-work-edge)!important;bottom:var(--vs-work-edge)!important;left:var(--vs-layer-start)!important;right:auto!important;
+  width:var(--vs-layer-width)!important;max-height:none!important;height:auto!important;min-width:0;
+  overflow:hidden;padding:0!important;border:1px solid var(--line);border-radius:var(--vs-radius-md,8px);
+  background:var(--bg);color:var(--text);isolation:isolate;
+}
+html .app:not(.phone):has(#web-layers-dock.is-open) .stage {
+  left:var(--vs-layer-stage)!important;min-width:0;
+}
+html body:not(.qz-open):not(.crs-open) .app:not(.phone):has(#web-layers-dock.is-open) .navbar {
+  left:var(--vs-work-gap)!important;width:min(330px,calc(100% - 104px))!important;
+}
+html .app:not(.phone):has(#web-layers-dock.is-open) .loading-bar {left:var(--vs-work-gap)!important;min-width:0;max-width:calc(100% - 24px)}
+html .app:not(.phone):has(#web-layers-dock.is-open) .sidebar:not(:has(.quiz-panel)),
+html .app:not(.phone):has(#web-layers-dock.is-open) .tools-wrap {display:none!important}
+html .app:not(.phone):has(#web-layers-dock.is-open) .web-rail {opacity:1!important;pointer-events:auto!important}
+html .app:not(.phone):has(#web-layers-dock.is-open) .web-layers-fab {opacity:1!important;pointer-events:auto!important}
+html.ex-clean .app:not(.phone):has(#web-layers-dock.is-open) .stage,
+body.qz-open .app:not(.phone):has(#web-layers-dock.is-open) .stage,
+body.crs-open .app:not(.phone):has(#web-layers-dock.is-open) .stage {left:0!important}
+html.ex-clean .web-layers-dock,body.qz-open .web-layers-dock,body.crs-open .web-layers-dock,
+.app.phone .web-layers-dock {display:none!important}
+.vs-layer-dock-header {display:flex;align-items:center;gap:8px;min-height:47px;padding:0 12px 0 12px;border-bottom:1px solid var(--line);flex:none}
+.vs-layer-dock-header > svg{color:var(--muted);flex:none}
+.vs-layer-dock-header h2{flex:1;font-size:16px;font-weight:650;margin:0;color:var(--text)}
+.vs-layer-close{width:30px;height:30px;display:grid;place-items:center;border:0;border-radius:8px;color:var(--muted);background:transparent;cursor:pointer;padding:0}
+.vs-layer-close:hover{background:var(--hover);color:var(--text)}
+html body .app:not(.phone) .web-layers-dock .web-layers-body{flex:1 1 auto!important;min-height:0!important;min-width:0;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain;padding:12px!important;box-sizing:border-box;scrollbar-width:thin}
+.vs-layer-overview,.vs-layer-detail{display:flex;flex-direction:column;gap:8px;min-width:0}
+.vs-layer-summary,.vs-layer-detail-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.vs-layer-action,.vs-layer-back{border:1px solid var(--line);border-radius:8px;min-height:30px;padding:4px 8px;font:inherit;font-size:12px;background:transparent;color:var(--text);cursor:pointer}
+.vs-layer-action[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.vs-layer-action:hover,.vs-layer-back:hover{background:var(--hover)}
+.vs-layer-search{width:100%;min-width:0;box-sizing:border-box;min-height:36px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--fill,transparent);color:var(--text);font:inherit;font-size:13px}
+.vs-layer-section-title{font-size:12px;font-weight:650;color:var(--muted);margin:8px 0 0;letter-spacing:0;text-transform:none}
+.vs-pick-presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:0}
+.vs-pick-presets button{min-width:0;min-height:34px;padding:4px 8px;font:inherit;font-size:12px;line-height:1.2;background:var(--hover);border:1px solid var(--line);border-radius:8px;color:var(--text);cursor:pointer;white-space:normal;word-break:normal;overflow-wrap:normal}
+.vs-pick-presets button:hover{border-color:var(--accent)}
+.vs-pick-list{list-style:none;padding:0;margin:0;display:grid;gap:2px;min-width:0}
+.vs-pick-main{display:flex;align-items:center;gap:2px;min-width:0;border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent)}
+.web-layers-dock .vs-pick-eye{width:34px;min-width:34px;min-height:38px;flex:none}
+.web-layers-dock .vs-pick-name{min-width:0;min-height:38px;padding:4px 4px 4px 3px;gap:8px;text-align:left}
+.web-layers-dock .vs-pick-name > span{flex:1;min-width:0;white-space:normal;overflow-wrap:normal;word-break:normal;line-height:1.25}
+.web-layers-dock .vs-pick-name > svg{flex:none;transform:rotate(-90deg);color:var(--muted)}
+.vs-layer-empty,.vs-layer-count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.vs-layer-back{align-self:flex-start;display:flex;align-items:center;gap:4px;color:var(--muted)}
+.vs-layer-back svg{transform:rotate(90deg)}
+.vs-layer-detail-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vs-layer-detail-title h3{margin:0;min-width:0;font-size:18px;line-height:1.25}
+.vs-layer-opacity{display:flex;flex-direction:column;gap:8px;font-size:12px;color:var(--muted);margin-top:4px}
+.vs-layer-opacity span{display:flex;justify-content:space-between}
+.vs-layer-opacity output{color:var(--text);font-variant-numeric:tabular-nums}
+.vs-layer-opacity input{width:100%;min-width:0;margin:0;box-sizing:border-box}
+@media(max-width:900px){html .app:not(.phone){--vs-work-edge:12px;--vs-work-gap:8px;--vs-layer-width:min(38vw,290px)}}
+@media(max-height:650px){html body .app:not(.phone) .web-rail{gap:1px!important;padding:3px!important}html body .app:not(.phone) .web-rail > button,html body .app:not(.phone) .web-rail > .web-fly-wrap > button{height:clamp(26px,5.6vh,36px)!important}}
+@media(pointer:coarse){.web-layers-dock .vs-pick-eye{width:44px;min-width:44px}.web-layers-dock .vs-pick-name,.web-layers-dock .vs-pick-eye,.vs-layer-close,.vs-layer-action,.vs-layer-back,.vs-layer-search,.vs-pick-presets button{min-height:44px}}
+/* Keep the legacy/native Layers tab; the web rail is the single entry in desktop browser mode. */
+html.vs-layers-docked #tab-layers{display:none}
+html.vs-layers-docked #tabpanel-layers > *{display:none!important}
+html.vs-layers-docked:lang(nl) #tabpanel-layers::before{content:"Kies lagen via de lagenknop links.";display:block;padding:16px;color:var(--muted)}
+html.vs-layers-docked:lang(en) #tabpanel-layers::before{content:"Choose layers using the layers button on the left.";display:block;padding:16px;color:var(--muted)}
+
+/* Use the same top line for the info card and the side controls. */
+html body .app:not(.phone):has(.web-rail) .info-wrap {top:var(--vs-work-edge)!important}
+@media (pointer:coarse) and (min-height:650px){html body .app:not(.phone) .web-rail > button,html body .app:not(.phone) .web-rail > .web-fly-wrap > button{width:44px!important;height:44px!important}html body .app:not(.phone) .web-rail > .web-fly-wrap{width:44px}html .app:not(.phone){--vs-work-rail:54px}}
