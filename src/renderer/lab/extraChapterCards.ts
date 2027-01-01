@@ -99,6 +99,60 @@ Ligamentum collaterale carpi ulnare|Mediale polsband van ulna naar handwortel.
 Ligamentum collaterale digiti|Laterale of mediale band van een vingergewricht.
 Lamina palmaris|Ventrale vezelkraakbenige plaat die hyperextensie van vingergewricht remt.
 Retinaculum extensorum (manus)|Peesband aan dorsale pols voor extensorpezen.
+Cingulum membri superioris|Benige gordel die het vrije bovenste lidmaat met de romp verbindt.
+Carpus|Acht korte botten tussen onderarm en middenhand.
+Epiphysis proximalis humeri|Proximale verbreding van humerus met gewrichtskop en beide tuberkels.|Humerus
+Diaphysis humeri|Lange middenschacht van het bovenarmbeen.|Humerus
+Epiphysis distalis humeri|Uiteinde van de humerus bij het ellebooggewricht.|Humerus
+Capsula articularis (schouder)|Omhulling van de verbinding tussen humerus en scapula.
+Capsula articularis (elleboog)|Gemeenschappelijk gewrichtskapsel rond de drie elleboogverbindingen.
+Spatium subacromiale|Functionele ruimte tussen schouderdak en humeruskop.
+Articulatio carpometacarpalis II–V|Verbindingen tussen de distale carpale rij en de middenhandsbotten behalve de duim.
+Articulatio interphalangealis pollicis|Enige IP-gewricht van de duim.
+Articulatio mediocarpalis|Verbinding tussen de twee rijen handwortelbeenderen.
+Ligamentum sternoclaviculare posterius|Dorsale kapselversterking van het SC-gewricht.
+Ligamentum interclaviculare|Band over het jugulum die beide clavicula-uiteinden verbindt.
+Bursa subacromialis|Glijzak onder het schouderdak die wrijving van cuffpezen beperkt.
+Ligamentum transversum humeri|Overbrugt de groeve van de lange bicepspees.
+Sulcus nervi radialis|Dorsale humerusgroeve waarin de radiale zenuw verloopt.|Humerus
+Sulcus nervi ulnaris|Groeve achter de mediale epicondyl voor de ulnaire zenuw.|Humerus
+Fossa coronoidea|Ventrale uitholling boven de trochlea waarin het coronoïde uitsteeksel past bij flexie.|Humerus
+Fossa radialis|Ventrale uitholling boven het capitulum voor de radiuskop.|Humerus
+Incisura ulnaris radii|Gewrichtsinkeping aan het distale mediale radiusuiteinde.|Radius
+Hamulus ossis hamati|Palmaire haak van het hamatum.|Os hamatum
+Tuberculum ossis scaphoidei|Palmair uitsteeksel van het scaphoideum.|Os scaphoideum
+Tuberculum ossis trapezii|Palmair uitsteeksel van het trapezium.|Os trapezium
+Nervus medianus|Zenuw die met negen buigpezen onder het flexorenretinaculum passeert.
+Tendo musculi flexoris pollicis longi|Enige duimflexorpees in de carpale tunnel.
+Tendines musculi flexoris digitorum superficialis|Vier oppervlakkige vingerbuigpezen in de carpale tunnel.
+Tendines musculi flexoris digitorum profundi|Vier diepe vingerbuigpezen in de carpale tunnel.
+Elevatie (scapula)|Schoudergordel omhoog bewegen in het frontale vlak rond een sagittale as.
+Depressie (scapula)|Schoudergordel caudaal bewegen in het frontale vlak rond een sagittale as.
+Protractie (scapula)|Schouderblad naar voren langs de thorax bewegen in het transversale vlak.
+Retractie (scapula)|Schouderblad naar de wervelkolom bewegen.
+Opwaartse rotatie (scapula)|Schouderblad draait zodat de cavitas glenoidalis craniaalwaarts wijst.
+Neerwaartse rotatie (scapula)|Schouderblad draait zodat de cavitas glenoidalis caudaalwaarts wijst.
+Anteversie (schouder)|Bovenarm voorwaarts heffen in het sagittale vlak rond een transversale as.
+Retroversie (schouder)|Bovenarm achterwaarts bewegen in het sagittale vlak.
+Abductie (schouder)|Bovenarm zijwaarts van de romp bewegen rond een sagittale as.
+Adductie (schouder)|Bovenarm terug naar de romp bewegen in het frontale vlak.
+Endorotatie (schouder)|Humerus om zijn lengteas naar binnen draaien.
+Exorotatie (schouder)|Humerus om zijn lengteas naar buiten draaien.
+Flexie (elleboog)|Hoek tussen bovenarm en onderarm verkleinen in het sagittale vlak.
+Extensie (elleboog)|Hoek tussen bovenarm en onderarm vergroten.
+Pronatie (onderarm)|Radius kruist de ulna bij rotatie rond de lengteas.
+Supinatie (onderarm)|Onderarm draait zodat radius en ulna evenwijdig liggen.
+Palmairflexie (pols)|Hand naar palmair buigen rond een transversale as.
+Dorsiflexie (pols)|Hand naar handrugzijde bewegen.
+Radiale deviatie|Hand aan de pols richting duimzijde bewegen.
+Ulnaire deviatie|Hand aan de pols richting pinkzijde bewegen.
+Oppositie (duim)|Duimpulp naar een andere vingertop brengen.
+Flexie (duim)|Duim over de handpalm bewegen in het frontale vlak.
+Abductie (duim)|Duim uit het vlak van de handpalm bewegen.
+Flexie (vingers)|Vingers buigen bij MCP- en IP-gewrichten.
+Extensie (vingers)|Vingers strekken bij MCP- en IP-gewrichten.
+Abductie (vingers)|Vingers spreiden ten opzichte van de middelvinger.
+Adductie (vingers)|Vingers weer naar de middelvinger brengen.
 @4
 Musculus trapezius|Trekt scapula op, terug of omlaag afhankelijk van het vezeldeel.
 Musculus sternocleidomastoideus|Kantelt het hoofd ipsilateraal en draait contralateraal.
@@ -152,6 +206,44 @@ Musculi lumbricales (manus)|Buigen MCP en strekken IP, afkomstig uit diepe flexo
 Musculi interossei dorsales (manus)|Vier handspieren voor spreiden rond vinger III.
 Musculi interossei palmares|Drie handspieren voor sluiten naar vinger III.
 Aponeurosis palmaris|Vezelige plaat die de handpalm beschermt.
+Rotator cuff|Vier pezen rond de humeruskop die de schouder centreren.
+Pars descendens musculi trapezii|Craniale vezels die de schoudergordel heffen en opwaarts roteren.
+Pars transversa musculi trapezii|Horizontale middelste vezels die de scapula terugtrekken.
+Pars ascendens musculi trapezii|Onderste vezels die de scapula depressie en opwaartse rotatie geven.
+Pars clavicularis musculi pectoralis majoris|Bovenste borstspiervezels vanaf clavicula voor flexie in het schoudergewricht.
+Pars sternocostalis musculi pectoralis majoris|Borstspiergedeelte vanaf sternum en ribben voor adductie en endorotatie.
+Pars abdominalis musculi pectoralis majoris|Onderste vezels van de grote borstspier vanaf de voorste buikwand.
+Thenar|Spiermassa bij de basis van de duim.
+Hypothenar|Spiermassa aan de pinkzijde van de handpalm.
+Musculi lumbricales I–II (manus)|Eerste twee wormvormige handspieren worden door de medianus geïnnerveerd.
+Musculi lumbricales III–IV (manus)|Twee ulnaire wormvormige handspieren, geïnnerveerd door de ulnaris.
+Musculus palmaris brevis|Dun huidspiertje in de ulnaire handpalm.
+Caput humerale musculi pronatoris teretis|Oppervlakkige pronatorkop vanaf de mediale epicondyl.
+Caput ulnare musculi pronatoris teretis|Diepe pronatorkop vanaf de processus coronoideus.
+Caput humerale musculi flexoris carpi ulnaris|Kop van de ulnaire polsbuiger vanaf mediale humerusepicondyl.
+Caput ulnare musculi flexoris carpi ulnaris|Kop van de ulnaire polsbuiger vanaf olecranon en ulna.
+Retinaculum flexorum (manus)|Dwarslopende peesband over de carpale tunnel.
+Retinaculum extensorum (manus)|Dorsale peesband die extensorpezen bij de pols fixeert.
+Eerste dorsale peeskoker|Bevat abductor pollicis longus en extensor pollicis brevis.
+Nervus accessorius|Motorische zenuw van trapezius en sternocleidomastoideus.
+Nervus dorsalis scapulae|Zenuw voor de ruitvormige spieren en vaak levator scapulae.
+Nervus thoracicus longus|Zenuw voor serratus anterior.
+Nervus suprascapularis|Zenuw van supra- en infraspinatus.
+Nervus axillaris|Zenuw voor deltoideus en teres minor.
+Nervus subscapularis|Zenuwtakken naar subscapularis, onderste tak ook naar teres major.
+Nervus thoracodorsalis|Zenuw naar latissimus dorsi.
+Nervus pectoralis medialis|Mediale borstzenuw naar beide pectoralisspieren.
+Nervus pectoralis lateralis|Laterale borstzenuw naar vooral pectoralis major.
+Nervus musculocutaneus|Zenuw voor coracobrachialis, biceps en brachialis.
+Nervus radialis|Zenuw voor de strekspieren van bovenarm en onderarm.
+Nervus medianus|Zenuw voor de meeste buigspieren in de onderarm en een deel van de duimspieren.
+Nervus ulnaris|Zenuw voor de meeste intrinsieke handspieren en flexor carpi ulnaris.
+Crista tuberculi majoris|Benige lip van de intertuberculaire groeve waar pectoralis major aanhecht.|Humerus
+Crista tuberculi minoris|Mediale lip van de intertuberculaire groeve waar teres major aanhecht.|Humerus
+Lacertus fibrosus|Aponeurotische uitbreiding van de bicepspees naar de onderarmfascie.
+Vaginae tendinum carpales dorsales|Peeskokers onder het extensorenretinaculum aan de pols.
+Tabatière anatomique|Dorsoradiale polskuil tussen lange en korte duimstrekpees en lange duimabductor.
+Arteria radialis|Slagader in de bodem van de anatomische snuifdoos.
 @5
 Neuron|Cel die elektrische en chemische signalen doorgeeft.
 Dendriet|Uitloper die signalen naar het soma ontvangt.
@@ -192,6 +284,106 @@ Truncus sympathicus|Paravertebrale keten van sympathische ganglia.
 Dermatoom|Huidgebied dat overwegend bij één ruggenmergsegment hoort.
 Myotoom|Spieren of bewegingen die overwegend bij één segment horen.
 Spierspoel|Receptor die spierlengte en rek registreert.
+Systema nervosum centrale|Hersenen en ruggenmerg vormen samen dit deel.
+Systema nervosum periphericum|Alle zenuwen en ganglia buiten het centrale zenuwstelsel.
+Neuron pseudounipolare|Sensibele zenuwcel met één uitloper die splitst in perifere en centrale tak.
+Neuron multipolare|Zenuwcel met één axon en meerdere dendrieten, typisch bij motorneuronen.
+Neuron motoricum|Zenuwcel waarvan de impuls een spier kan aansturen.
+Neuron sensorium|Zenuwcel die informatie van receptoren naar het CZS doorgeeft.
+Afferente zenuwbaan|Verbinding die sensibele signalen naar het centrale zenuwstelsel brengt.
+Efferente zenuwbaan|Verbinding die signalen van het centrale zenuwstelsel naar effectoren brengt.
+Somatisch zenuwstelsel|Zenuwstelsel voor bewuste sensibiliteit en skeletmotoriek.
+Autonoom zenuwstelsel|Zenuwstelsel voor onbewuste regulatie van organen.
+Sympathisch zenuwstelsel|Autonome tak die het lichaam voorbereidt op verhoogde activiteit.
+Parasympathisch zenuwstelsel|Autonome tak die onder meer rust en vertering ondersteunt.
+Fasciculus nervi|Bundel zenuwvezels omgeven door perineurium.
+Sulcus medianus posterior|Dorsale middengroeve van het ruggenmerg.
+Commissura grisea|Verbindt de twee helften van de grijze stof rond het centrale kanaal.
+Funiculus anterior|Ventrale witte-stofstreng van een ruggenmergsegment.
+Funiculus lateralis|Laterale witte-stofstreng tussen dorsale en ventrale wortelgebieden.
+Funiculus posterior|Dorsale witte-stofstreng naast de achterste middengroeve.
+Ganglion sympathicum|Autonoom ganglion van de sympathische grensstreng.
+Plexus cervicalis|Zenuwvlecht van de bovenste cervicale ventrale rami.
+Plexus brachialis|Zenuwvlecht voor schoudergordel en bovenste lidmaat.
+Plexus lumbalis|Zenuwvlecht van lumbale ventrale rami.
+Plexus sacralis|Zenuwvlecht in het bekken voor bil en onderste lidmaat.
+Reflexboog|Route van receptor via afferente zenuw en ruggenmerg naar effector.
+Monosynaptische reflex|Reflex met één synaps tussen sensibel en motorisch neuron.
+Polysynaptische reflex|Reflex met minstens één interneuron tussen aanvoer en motorische uitvoer.
+Motorische eindplaat|Synaps waarmee een motoraxon de skeletspier activeert.
+Golgi-peesorgaan|Receptor die in pezen spierspanning waarneemt.
+Reflexus bicipitalis|Peesreflex van biceps, vooral C5–C6.
+Reflexus tricipitalis|Peesreflex van triceps, vooral C7.
+Reflexus patellaris|Kniepeesreflex via n. femoralis, vooral L3–L4.
+Reflexus achilleus|Reflex van de achillespees via n. tibialis, vooral S1.
+Neurapraxie|Tijdelijke geleidingsstoornis waarbij de axoncontinuïteit behouden blijft.
+Axonotmesis|Letsel waarbij axonen onderbroken zijn maar bindweefselbanen deels intact kunnen blijven.
+Neurotmesis|Volledige zenuwonderbreking met ernstige schade aan de omgevende structuren.
+Acetylcholine|Neurotransmitter aan de motorische eindplaat en bij autonome ganglia.
+Noradrenaline|Gebruikelijke neurotransmitter van de meeste postganglionaire sympathische vezels.
+Encephalon|Alle hersendelen binnen de schedel.
+Cerebellum|Kleine hersenen, onder meer voor coördinatie van beweging.
+Telencephalon|Embryonaal hersendeel waaruit de grote hersenhemisferen ontstaan.
+Diencephalon|Tussenhersenen, onder meer thalamus en hypothalamus.
+Mesencephalon|Middenhersenen tussen diencephalon en pons.
+Insula|Hersenschors diep in de laterale groeve.
+Bulbus olfactorius|Voorste reukstructuur boven de lamina cribrosa.
+Hypophysis|Endocriene klier onder de hypothalamus.
+Corpus mamillare|Kleine hypothalamische structuur betrokken bij geheugen.
+Chorda dorsalis|Embryonale middellijnstructuur die neurale ontwikkeling beïnvloedt.
+Neurale plaat|Verdikking van het ectoderm waaruit het centrale zenuwstelsel ontstaat.
+Neurale groeve|Middellijninkeping van de neurale plaat voorafgaand aan sluiting.
+Neurale lijst|Embryonale celgroep die onder meer perifere ganglia vormt.
+Neurale buis|Gesloten embryonale buis waaruit hersenen en ruggenmerg ontstaan.
+Dakplaat|Dorsale middellijnzone van de zich ontwikkelende neurale buis.
+Vleugelplaat (alar plate)|Dorsale embryonale zone waaruit sensibele ruggenmergregio's ontstaan.
+Grondplaat (basal plate)|Ventrale embryonale zone waaruit motorische ruggenmergregio's ontstaan.
+Bodemplaat|Ventrale middellijnzone van de embryonale neurale buis.
+Neuron bipolare|Zenuwcel met twee afzonderlijke uitlopers.
+Piramidecel|Multipolaire neuron met driehoekig soma, kenmerkend voor bepaalde corticale lagen.
+Purkinjecel|Grote cerebellaire neuron met een zeer vertakte dendritische boom.
+Satellietcel|Gliale cel die neuroncellichamen omsluit in perifere ganglia.
+Axonheuvel|Overgang van het soma naar het axon.
+Axoninitiaalsegment|Eerste deel van het axon waar meestal actiepotentialen starten.
+Nissl-substantie|Ruw endoplasmatisch reticulum in het neuroncellichaam en dendrieten.
+Neurofilament|Cytoskeletelement dat de stevigheid van neuronen ondersteunt.
+Microtubulus|Cytoskeletbuis voor structuur en axonaal transport.
+Presynaptisch membraan|Membraan van de signaalafgevende zijde van een synaps.
+Postsynaptisch membraan|Membraan van de ontvangende zijde van een synaps.
+Synaptische spleet|Smalle extracellulaire ruimte tussen de twee synaptische membranen.
+Synaptisch vesikel|Blaasje dat neurotransmitter bevat vóór vrijstelling.
+Axosomatische synaps|Synaps waarbij een axon eindigt op een ander cellichaam.
+Axodendritische synaps|Synaps waarbij een axon contact maakt met een dendriet.
+Axoaxonale synaps|Synaps waarbij een axon contact maakt met een ander axon.
+Interneuron|Neuron dat signalen binnen een lokaal circuit doorgeeft.
+Alfa-motorneuron|Motorische zenuwcel die extrafusale skeletspiervezels aanstuurt.
+Tractus corticospinalis|Dalende baan voor vooral willekeurige motoriek.
+Decussatio pyramidum|Kruising van het grootste deel van de corticospinale vezels in het verlengde merg.
+Cortex motorius|Hersenschors die motorische commando's genereert.
+Cortex somatosensorius|Hersenschors waar somatische sensibiliteit wordt verwerkt.
+Foramen intervertebrale|Opening tussen opeenvolgende wervels waar een spinale zenuw uittreedt.
+Ramus meningeus nervi spinalis|Terugkerende tak van de spinale zenuw naar structuren in het wervelkanaal.
+Ramus medialis rami dorsalis|Mediale vertakking van de dorsale spinale zenuwtak.
+Ramus lateralis rami dorsalis|Laterale vertakking van de dorsale spinale zenuwtak.
+Ramus cutaneus lateralis|Laterale huidtak van een typische thoracale ventrale ramus.
+Ramus cutaneus anterior|Voorste huidtak van een typische intercostale zenuw.
+Nervi splanchnici|Viscerale zenuwen die autonome en viscerosensibele vezels geleiden.
+Ganglion cervicale superius|Hoogste cervicale ganglion van de sympathische grensstreng.
+Ganglion cervicale medium|Middelste cervicale sympathische ganglion.
+Ganglion cervicothoracicum|Stervormig ganglion bij de overgang van hals naar thorax.
+Ganglion coeliacum|Prevertebraal sympathisch ganglion bij de truncus coeliacus.
+Ganglion mesentericum superius|Prevertebraal ganglion nabij de arteria mesenterica superior.
+Ganglion mesentericum inferius|Prevertebraal ganglion nabij de arteria mesenterica inferior.
+Nervus splanchnicus major|Grote thoracale ingewandszenuw met preganglionaire sympathische vezels.
+Nervi splanchnici pelvini|Parasympathische vezels uit S2–S4 naar bekkenorganen.
+Plexus hypogastricus|Autonome zenuwvlecht voor onder meer de bekkenorganen.
+Preganglionair neuron|Autonome neuronen die in het centrale zenuwstelsel beginnen en in een ganglion schakelen.
+Postganglionair neuron|Autonome neuronen die vanuit een ganglion naar het doelorgaan lopen.
+Bloed-hersenbarrière|Scheiding van bloed en hersenmilieu, vooral door endotheliale tight junctions.
+Incisura scapulae|Inkeping aan de bovenrand van de scapula voor de suprascapulaire zenuw.|Scapula
+Foramen axillare laterale|Vierzijdige okseldoorgang voor de axillaire zenuw.
+Canalis ulnaris|Guyon-kanaal aan de palmaire ulnaire zijde van de pols.
+Canalis adductorius|Doorgang in de mediale dij voor vaten en onder meer n. saphenus.
 @6
 Musculus iliocostalis|Meest laterale kolom van de erector spinae.
 Musculus longissimus|Middelste longitudinale kolom van de erector spinae.
@@ -267,6 +459,55 @@ Nodi lymphatici cervicales|Lymfeklieren in hals.
 Nodi lymphatici parasternales|Lymfeklieren naast sternum.
 Nodi lymphatici inguinales|Lymfeklieren in lies.
 Nervi intercostales|Ventrale thoracale zenuwtakken in ribruimten.
+Musculus trapezius|Secundaire rugspier die hoofd en schoudergordel beïnvloedt.
+Musculus latissimus dorsi|Grote oppervlakkige rugspier die de humerus adduceert en endoroteert.
+Musculus rhomboideus major|Secundaire rugspier die de scapula naar mediaal trekt.
+Musculus rhomboideus minor|Kleinere ruitspier boven de grote ruitspier.
+Musculus levator scapulae|Spier van bovenste nekwervels naar bovenste scapularand.
+Musculus erector spinae|Langgerekte intrinsieke rugspiergroep voor extensie en stabiliteit.
+Tractus lateralis musculi erectoris spinae|Laterale groep autochtone rugmusculatuur voor onder meer ipsilaterale flexie en extensie.
+Tractus medialis musculi erectoris spinae|Mediale groep autochtone rugspieren bij doornuitsteeksels.
+Musculi levatores costarum breves|Korte ribheffers van een dwarsuitsteeksel naar de direct volgende rib.
+Musculi levatores costarum longi|Langere ribheffers die een rib overspannen.
+Musculi rotatores breves|Rugspieren van een dwarsuitsteeksel naar de volgende wervelboog.
+Musculi rotatores longi|Diepe rugspieren die twee wervelsegmenten overbruggen.
+Nervus suboccipitalis|Dorsale tak C1 naar kleine spieren diep in het achterhoofd.
+Ramus dorsalis nervi spinalis|Achterste tak van spinale zenuw voor autochtone rugspieren en huid van de rug.
+Ramus ventralis nervi spinalis|Voorste tak naar lichaamswand en ledematen.
+Plexus cervicalis|Ventrale cervicale zenuwvlecht met takken naar prevertebrale musculatuur.
+Linea semilunaris|Gebogen laterale grens van de rechte buikspier en diens schede.
+Intersectiones tendineae|Peesstroken die de rechte buikspier in segmenten onderverdelen.
+Diaphragma pelvis|Spierbodem gevormd door levator ani en coccygeus.
+Diaphragma urogenitale|Cursusbenaming voor het diepe urogenitale steun- en sluitapparaat van het perineum.
+Membrana perinei|Vezelige plaat in de urogenitale driehoek.
+Musculus sphincter ani internus|Onwillekeurige gladde sluitspier van het anale kanaal.
+Nervus pudendus|Zenuw voor perineale sensibiliteit en motoriek van onder meer de uitwendige sluitspieren.
+Nervus phrenicus|Zenuw van C3–C5 die het diafragma motorisch aanstuurt.
+Arcus aortae|Kromming van de aorta waaruit de grote hals- en armslagaders ontspringen.
+Arteria iliaca communis|Eindtak abdominale aorta, splitst in interne en externe bekkenslagader.
+Arteria iliaca externa|Loopt langs de bekkenrand en geeft de onderste epigastrische slagader af.
+Venae intercostales posteriores|Draineren de dorsale tussenribruimten onder meer naar het azygossysteem.
+Venae intercostales anteriores|Monden langs de voorste thoraxwand uit in de interne thoracale venen.
+Vena epigastrica inferior|Voert bloed uit de onderste voorste buikwand af naar v. iliaca externa.
+Ductus thoracicus|Grootste lymfevat dat lymfe terugvoert naar de veneuze hoek links.
+Ductus lymphaticus dexter|Rechter lymfatische afvoer naar de rechter veneuze hoek.
+Fascia transversalis|Bindweefsellaag aan de diepe zijde van de dwarse buikspier.
+Peritoneum parietale|Sereus vlies tegen de binnenzijde van de buikwand.
+Aponeurosis musculi obliqui externi abdominis|Peesplaat van de buitenste schuine buikspier.
+Aponeurosis musculi obliqui interni abdominis|Peesplaat van de binnenste schuine buikspier.
+Aponeurosis musculi transversi abdominis|Peesplaat van de dwarse buikspier richting rectusschede.
+Lacuna vasorum|Ruimte onder de liesband voor femorale vaten.
+Lacuna musculorum|Ruimte onder de liesband voor iliopsoas en femorale zenuw.
+Nervus subcostalis|Ventrale ramus T12 die onder de twaalfde rib verloopt.
+Processus xiphoideus|Caudale uitloper van het sternum.|Sternum
+Manubrium sterni|Bovenste gedeelte van het borstbeen.|Sternum
+Corpus sterni|Lange middendeel van het borstbeen.|Sternum
+Cartilagines costales|Kraakbenige voortzettingen van ribben naar anterior.
+Crus dextrum diaphragmatis|Rechter lumbale pijler van het middenrif.
+Crus sinistrum diaphragmatis|Linker lumbale pijler van het middenrif.
+Pars sternalis diaphragmatis|Kleine anterieure oorsprongszone van het middenrif.
+Pars costalis diaphragmatis|Oorsprongsdeel van het middenrif langs de onderste ribben.
+Pars lumbalis diaphragmatis|Achterste oorsprongsdeel van het middenrif vanaf de wervelkolom.
 @7
 Plexus brachialis|Zenuwvlecht van C5–T1 naar arm.
 Truncus superior|Vereniging van C5 en C6 in armplexus.
@@ -302,6 +543,40 @@ Venae radiales|Diepe begeleidende venen langs radiale arterie.
 Venae ulnares|Diepe begeleidende venen langs ulnaire arterie.
 Vena cephalica|Oppervlakkige laterale armvene die door deltopectorale groeve loopt.
 Vena basilica|Oppervlakkige mediale armvene die naar diepe vene overgaat.
+Radix anterior nervi spinalis|Ventrale motorische wortel vóór de fusie tot een gemengde spinale zenuw.
+Radix posterior nervi spinalis|Dorsale sensibele wortel met spinaal ganglion.
+Ganglion spinale|Knoop in de dorsale wortel met sensibele cellichamen.
+Ramus ventralis C5|Hoogste gebruikelijke ventrale wortel van de plexus brachialis.
+Ramus ventralis C6|Ventrale wortel die met C5 de bovenste truncus vormt.
+Ramus ventralis C7|Ventrale wortel die doorgaans de middelste truncus vormt.
+Ramus ventralis C8|Ventrale wortel die met T1 de onderste truncus vormt.
+Ramus ventralis T1|Laagste gebruikelijke ventrale wortel van de plexus brachialis.
+Pars supraclavicularis plexus brachialis|Bovenclaviculaire deel met wortels en trunci.
+Pars infraclavicularis plexus brachialis|Onderclaviculaire deel met fasciculi en terminale takken.
+Hiatus scalenus|Ruimte tussen voorste en middelste scalenus waar de plexus en a. subclavia passeren.
+Musculus pectoralis minor|Spier ventraal van een deel van het infraclaviculaire zenuwvlechtwerk.
+Nervus cutaneus brachii medialis|Sensibele tak naar de mediale bovenarm.
+Nervus cutaneus antebrachii medialis|Sensibele tak naar mediale onderarm.
+Nervus cutaneus antebrachii lateralis|Sensibele voortzetting van de musculocutane zenuw.
+Nervus interosseus anterior|Motorische medianustak naar diepe flexoren in de onderarm.
+Nervus interosseus posterior|Motorische voortzetting van de diepe radialistak naar extensoren.
+Sulcus nervi radialis|Groeve achter op de humerus waardoor de radiale zenuw loopt.|Humerus
+Sulcus nervi ulnaris|Groeve achter de mediale epicondyl.|Humerus
+Sulcus bicipitalis medialis|Mediale bovenarmgroeve met onder meer de a. brachialis en n. medianus.
+Canalis carpi|Doorgang van medianus en buigpezen bij de pols.
+Fossa cubitalis|Ventrale elleboogholte waarin onder meer de brachiale arterie en medianus verlopen.
+Vena mediana cubiti|Oppervlakkige verbindingsvene tussen basilica en cephalica in de elleboogplooi.
+Dermatoom (bovenste lidmaat)|Huidgebied verbonden met één ruggenmergsegment, anders dan het gebied van een perifere zenuw.
+Myotoom (bovenste lidmaat)|Spierfunctie die vooral aan een bepaald ruggenmergsegment gekoppeld is.
+Radix lateralis nervi mediani|Bijdrage van de laterale fasciculus aan de medianuszenuw.
+Radix medialis nervi mediani|Bijdrage van de mediale fasciculus aan de medianuszenuw.
+Ligamentum transversum scapulae superius|Overbrugt de scapulaire inkeping waar de suprascapulaire zenuw onderdoor loopt.
+Spatium costoclaviculare|Ruimte tussen clavicula en eerste rib waar zenuwen en vaten passeren.
+Arteria circumflexa humeri posterior|Arterie die vaak samen met n. axillaris door het laterale okselgat loopt.
+Arteria profunda brachii|Diepe armslagader die de radiale zenuw begeleidt.
+Arteria interossea communis|Korte tak van de ulnaire arterie naar de interosseale arteriën.
+Arteria interossea anterior|Vaatbundel aan de voorzijde van het tussenbeenvlies van de onderarm.
+Arteria interossea posterior|Arterie naar de dorsale onderarm.
 @8
 Os ilium|Bovenste brede component van het heupbeen.
 Os ischii|Achter-onderste component van het heupbeen.
@@ -395,6 +670,63 @@ Ligamentum calcaneonaviculare plantare|Ondersteunt taluskop en mediale voetboog.
 Ligamentum plantare longum|Lange plantaire band van calcaneus naar voorvoet.
 Ligamentum plantare breve|Korte plantaire verbinding tussen calcaneus en cuboideum.
 Articulatio talotarsalis|Functionele naam voor onderste spronggewricht.
+Cingulum pelvicum|Bekkengordel die de vrije onderste ledematen met het sacrale skelet verbindt.
+Synchondrosis|Kraakbenige verbinding tussen groeiende onderdelen van het skelet.
+Synostosis|Benige vergroeiing van twee oorspronkelijk losse botdelen.
+Fovea capitis femoris|Kleine indeuking van de femurkop voor de band naar het acetabulum.|Os femoris
+Fossa intercondylaris femoris|Dorsale ruimte tussen de twee femurcondylen.|Os femoris
+Facies articularis patellae|Achterste gewrichtsoppervlak dat tegen het femur glijdt.|Patella
+Basis patellae|Brede bovenrand van de knieschijf.|Patella
+Apex patellae|Caudale punt van de knieschijf.|Patella
+Corpus tibiae|Schacht van het gewichtdragende onderbeenbot.|Tibia
+Margo anterior tibiae|Voelbare voorste scherpe rand van het scheenbeen.|Tibia
+Margo interosseus tibiae|Laterale rand waaraan het tussenbeenvlies aanhecht.|Tibia
+Margo interosseus fibulae|Mediale rand waaraan het tussenbeenvlies aanhecht.|Fibula
+Incisura fibularis tibiae|Laterale distale tibia-uitsparing voor de fibula.|Tibia
+Facies articularis inferior tibiae|Distaal gewrichtsvlak voor de trochlea tali.|Tibia
+Facies articularis malleoli lateralis|Gewrichtsvlak aan de mediale zijde van de buitenenkel.|Fibula
+Caput tali|Voorrond uiteinde van de talus dat in het naviculare past.|Os tali
+Collum tali|Versmalling tussen kop en lichaam van het sprongbeen.|Os tali
+Corpus tali|Grote achterste gedeelte van het sprongbeen met de gewrichtsrol.|Os tali
+Trochlea tali|Bovenste gewrichtsrol die in de enkelvork past.|Os tali
+Sustentaculum tali|Mediale ondersteuning van de talus op de calcaneus.|Calcaneus
+Tarsus|Voetwortel bestaande uit zeven beenderen.
+Pes|Volledige voet, bestaande uit tarsus, metatarsus en phalanges.
+Crus|Onderbeen tussen knie en enkel.
+Articulatio tarsometatarsalis|Gewrichten tussen voetwortelbeenderen en middenvoetsbeenderen.
+Articulatio calcaneocuboidea|Verbinding van calcaneus met os cuboideum.
+Articulatio tarsi transversa|Functionele Chopart-lijn tussen talus/naviculare en calcaneus/cuboideum.
+Articulatio interphalangealis hallucis|Enige IP-gewricht van de grote teen.
+Articulatio interphalangealis proximalis (pedis)|Gewricht tussen de eerste twee teenkootjes van II–V.
+Articulatio interphalangealis distalis (pedis)|Gewricht tussen de laatste twee teenkootjes van II–V.
+Labrum acetabulare|Kraakbeenring die de heupkom verdiept.
+Ligamentum transversum acetabuli|Band die de incisura acetabuli overbrugt.
+Capsula articularis (heup)|Omhulling van het kogelgewricht van femurkop en acetabulum.
+Ligamentum sacroiliacum anterius|Ventrale vezelversterking tussen sacrum en ilium.
+Ligamentum sacroiliacum posterius|Dorsale gewrichtsversterking van het sacro-iliacale gewricht.
+Ligamentum sacroiliacum interosseum|Diepe sterke bindweefselverbinding tussen sacrum en ilium.
+Genu varum|Beenstand waarbij de knieën uit elkaar staan als de enkels samenkomen.
+Genu valgum|Beenstand waarbij de knieën naar elkaar wijzen als de enkels uit elkaar staan.
+Nutation (sacrum)|Sacrumbasis kantelt ventrocaudaal ten opzichte van de ilia.
+Contranutation (sacrum)|Sacrumbasis kantelt dorsocraniaal ten opzichte van de ilia.
+Flexie (heup)|Dij voorwaarts bewegen in het sagittale vlak.
+Extensie (heup)|Dij achterwaarts bewegen in het sagittale vlak.
+Abductie (heup)|Dij lateraal van de middellijn bewegen.
+Adductie (heup)|Dij naar de middellijn brengen.
+Endorotatie (heup)|Dij naar binnen draaien rond de longitudinale as.
+Exorotatie (heup)|Dij naar buiten draaien rond de longitudinale as.
+Flexie (knie)|Hoek tussen bovenbeen en onderbeen verkleinen.
+Extensie (knie)|Onderbeen strekken ten opzichte van het bovenbeen.
+Endorotatie (knie)|Naar binnen draaien van de tibia ten opzichte van femur bij gebogen knie.
+Exorotatie (knie)|Naar buiten draaien van de tibia ten opzichte van femur bij gebogen knie.
+Dorsiflexie (enkel)|Voetrug naar de voorzijde van het onderbeen bewegen.
+Plantairflexie (enkel)|Voet in de richting van de voetzool bewegen.
+Inversie (voet)|Voetzool naar mediaal kantelen, vooral in het onderste spronggewricht.
+Eversie (voet)|Voetzool naar lateraal kantelen, vooral in het onderste spronggewricht.
+Abductie (tenen)|Tenen van de tweede teen af spreiden.
+Adductie (tenen)|Tenen naar de tweede teen toe brengen.
+Flexie (tenen)|Tenen naar de plantaire zijde buigen.
+Extensie (tenen)|Tenen naar de dorsale zijde bewegen.
 @9
 Musculus iliacus|Spier vanuit fossa iliaca naar trochanter minor.
 Musculus gluteus maximus|Grote bilspier, strekt en exoroteert heup.
@@ -442,6 +774,35 @@ Musculus quadratus plantae|Corrigeert trekrichting lange teenbuiger.
 Musculi lumbricales (pedis)|Buigen MTP en strekken IP van tenen.
 Musculi interossei plantares|Drie plantaire spieren die tenen adduceren.
 Musculi interossei dorsales (pedis)|Vier dorsale spieren die tenen abduceren.
+Musculus iliopsoas|Samengestelde heupflexor met psoas major en iliacus.
+Musculus quadriceps femoris|Vierkoppige extensor van de knie.
+Musculus triceps surae|Kuitspiergroep gevormd door gastrocnemius en soleus.
+Caput longum musculi bicipitis femoris|Hamstringkop vanaf tuber ischiadicum.
+Caput breve musculi bicipitis femoris|Korte kop van de biceps femoris vanaf de femurschacht.
+Caput mediale musculi gastrocnemii|Mediale kop van de oppervlakkige kuitspier.
+Caput laterale musculi gastrocnemii|Laterale kop van de oppervlakkige kuitspier.
+Tractus iliotibialis|Verdikte laterale fascie van heup tot proximale tibia.
+Fascia lata|Sterke omhullende fascie van het bovenbeen.
+Fascia cruris|Bindweefselomhulsel van de onderbeenspiercompartimenten.
+Compartiment anterius cruris|Voorste onderbeenloge met dorsaalflexoren en n. fibularis profundus.
+Compartiment laterale cruris|Laterale onderbeenloge met evertoren en n. fibularis superficialis.
+Compartiment posterius superficiale cruris|Oppervlakkige achterste onderbeenloge met de grote plantairflexoren.
+Compartiment posterius profundum cruris|Diepe achterste onderbeenloge met lange teenflexoren en tibialis posterior.
+Canalis malleolaris (tarsale tunnel)|Ruimte achter de mediale malleolus onder retinaculum flexorum.
+Arteria tibialis posterior|Slagader in de diepe posterieure onderbeenloge achter de mediale enkel.
+Venae tibiales posteriores|Begeleidende diepe venen achter de mediale enkel.
+Nervus tibialis|Zenuw tussen de achterste tibiale vaten en lange halluxflexor bij de mediale enkel.
+Nervus femoralis|Zenuw voor onder meer quadriceps, iliacus en sartorius.
+Nervus obturatorius|Belangrijkste motorische zenuw van de mediale dijloge.
+Nervus gluteus superior|Zenuw voor gluteus medius, minimus en tensor fasciae latae.
+Nervus gluteus inferior|Zenuw voor gluteus maximus.
+Nervus ischiadicus|Grote zenuw voor hamstrings via zijn tibiale en fibulaire componenten.
+Nervus fibularis profundus|Zenuw van de anterieure onderbeenloge.
+Nervus fibularis superficialis|Zenuw van de laterale onderbeenloge.
+Nervus plantaris medialis|Tibiale eindtak naar een deel van de intrinsieke voetspieren.
+Nervus plantaris lateralis|Tibiale eindtak naar de meeste intrinsieke voetspieren.
+Pronatie (voet)|Combinatie van eversie, abductie en dorsiflexie.
+Supinatie (voet)|Combinatie van inversie, adductie en plantairflexie.
 @10
 Plexus lumbalis|Zenuwvlecht in psoas, hoofdzakelijk L1–L4.
 Truncus lumbosacralis|Bundel L4–L5 op weg naar sacrale plexus.
@@ -481,6 +842,42 @@ Venae fibulares|Diepe venen die fibulaire arterie begeleiden.
 Vena saphena magna|Lange oppervlakkige vene langs mediale zijde been en dij.
 Vena saphena parva|Oppervlakkige vene achter op onderbeen.
 Venae perforantes|Verbinden oppervlakkig met diep veneus systeem.
+Plexus lumbosacralis|Alle lumbale en sacrale zenuwvlechten samen.
+Ramus ventralis L4|Deel van de lumbale plexus dat ook vezels afgeeft naar de lumbosacrale stam.
+Ramus ventralis L5|Vormt met vezels uit L4 de truncus lumbosacralis.
+Foramina sacralia pelvina|Openingen aan de bekkenzijde van het sacrum waar ventrale sacrale takken uittreden.|Os sacrum
+Nervus coccygeus|Kleine spinale zenuw bij het staartbeen die bijdraagt aan de coccygeale plexus.
+Nervus saphenus|Lange sensibele eindtak van de femorale zenuw naar de mediale onderbeen- en voetregio.
+Nervus suralis|Sensibele zenuw aan posterolaterale zijde van het onderbeen en laterale voetrand.
+Musculus piriformis|Diepe bilspier die het grote zitbeengat in boven- en onderdoorgang verdeelt.
+Ligamentum sacrospinale|Band van sacrum naar spina ischiadica; begrenst de zitbeengaten.
+Ligamentum sacrotuberale|Band van sacrum naar tuber ischiadicum; begrenst het kleine zitbeengat.
+Vena iliaca communis|Ontstaat uit de interne en externe iliacale venen.
+Vena iliaca interna|Verzamelt bloed uit het bekken.
+Vena cava inferior|Grote vene waarin de beide gemeenschappelijke iliacale venen samenkomen.
+Arcus plantaris profundus|Arteriële boog in de voetzool.
+Arteria epigastrica inferior|Tak van a. iliaca externa naar de voorste buikwand.
+Arteria circumflexa ilium profunda|Tak langs de diepe zijde van de crista iliaca.
+Arteria circumflexa ilium superficialis|Oppervlakkige femorale tak richting spina iliaca anterior superior.
+Arteria circumflexa femoris medialis|Belangrijke arterie voor het proximale femur en femurkop.
+Arteria circumflexa femoris lateralis|Arterie met takken naar de laterale dij.
+Arteria descendens genus|Distaal femorale tak die bijdraagt aan de knievaatverbindingen.
+Arteria genus superior medialis|Bovenste mediale geniculate tak rond de knie.
+Arteria genus superior lateralis|Bovenste laterale geniculate tak rond de knie.
+Arteria genus media|Diepe popliteale tak naar interne kniestructuren.
+Arteria genus inferior medialis|Onderste mediale geniculate tak.
+Arteria genus inferior lateralis|Onderste laterale geniculate tak.
+Arteriae surales|Popliteale takken voor met name de kuitspieren.
+Arteria recurrens tibialis anterior|Terugkerende tak naar het arteriële netwerk rond de knie.
+Arteria malleolaris anterior medialis|Arterie naar het anteromediale enkelgebied.
+Arteria malleolaris anterior lateralis|Arterie naar het anterolaterale enkelgebied.
+Arteria arcuata|Boogvormige voetrugslagader voor dorsale middenvoetsarteriën.
+Arteriae metatarsales dorsales|Dorsale arteriële takken tussen middenvoetsbeenderen.
+Arteriae metatarsales plantares|Plantaire arteriële takken tussen middenvoetsbeenderen.
+Nervi clunium inferiores|Sensibele takken naar de onderste bilstreek.
+Nervus musculi piriformis|Rechtstreekse sacrale plexustak naar piriformis.
+Nervus musculi obturatorii interni|Sacrale plexustak die ook gemellus superior innerveert.
+Nervus musculi quadrati femoris|Sacrale plexustak die ook gemellus inferior innerveert.
 @11
 Malleus|Gehoorsbeentje bevestigd aan trommelvlies.
 Incus|Middelste gehoorsbeentje tussen hamer en stijgbeugel.
@@ -560,6 +957,42 @@ Sinus sigmoideus|S-vormige durale sinus die overgaat in interne jugularis.
 Arteria carotis interna|Slagader naar hersenen via canalis caroticus.
 Arteria vertebralis|Slagader naar schedel via foramen magnum.
 Arteria meningea media|Dura-arterie via foramen spinosum.
+Calvaria|Schedeldak van voorhoofdsbeen, wandbeenderen en deel van het achterhoofdsbeen.
+Basis cranii externa|Onderzijde van schedelbasis zichtbaar van buitenaf.
+Basis cranii interna|Binnenzijde schedelbasis met drie schedelgroeven.
+Cavitas nasi|Benige neusholte tussen gezichtsschedel en voorste schedelbasis.
+Neurocranium|Botomhulling rond de hersenen.
+Viscerocranium|Skelet van het aangezicht.
+Atlas (C1)|Eerste halswervel die articuleert met de occipitale condylen.
+Clivus|Schuin oplopend botvlak tussen foramen magnum en sella turcica.
+Facies interna ossis parietalis|Binnenvlak van het wandbeen met vasculaire groeven.|Os parietale
+Facies externa ossis parietalis|Convex buitenvlak van het wandbeen.|Os parietale
+Sulcus sinus sagittalis superioris (frontale)|Groeve aan de endocraniale zijde van het voorhoofdsbeen voor de bovenste sagittale sinus.|Os frontale
+Sulcus sinus sagittalis superioris (parietale)|Groeve langs de sagittale rand van het wandbeen.|Os parietale
+Sulcus sinus sagittalis superioris (occipitale)|Groeve boven de eminentia cruciformis aan de endocraniale achterhoofdszijde.|Os occipitale
+Foramen jugulare|Doorgang tussen slaapbeen en achterhoofdsbeen voor onder meer CN IX–XI.
+Foramen lacerum|Onregelmatige opening in de schedelbasis tussen drie botten.
+Nervus olfactorius|CN I loopt met fijne vezels door de lamina cribrosa.
+Nervus opticus|CN II komt via de canalis opticus in de orbita.
+Nervus oculomotorius|CN III bereikt de orbita via de fissura orbitalis superior.
+Nervus trochlearis|CN IV loopt via de bovenste orbitaspleet.
+Nervus trigeminus|CN V met drie grote sensorische en deels motorische takken.
+Nervus ophthalmicus|Eerste trigeminustak, treedt via de fissura orbitalis superior de orbita binnen.
+Nervus maxillaris|Tweede trigeminustak, loopt door het foramen rotundum.
+Nervus mandibularis|Derde trigeminustak, loopt door het foramen ovale.
+Nervus abducens|CN VI loopt via de bovenste orbitaspleet naar de rechte laterale oogspier.
+Nervus facialis|CN VII loopt via de binnenste gehoorgang en het aangezichtskanaal naar buiten.
+Nervus vestibulocochlearis|CN VIII gebruikt de interne gehoorgang voor gehoor en evenwicht.
+Nervus cochlearis|Deel van CN VIII dat auditieve informatie uit cochlea geleidt.
+Nervus vestibularis|Deel van CN VIII dat evenwichtsinformatie doorgeeft.
+Nervus glossopharyngeus|CN IX verlaat de schedel door het foramen jugulare.
+Nervus vagus|CN X verlaat de schedel door het foramen jugulare.
+Nervus accessorius|CN XI verlaat de schedel door het foramen jugulare.
+Nervus hypoglossus|CN XII loopt door de canalis nervi hypoglossi.
+Arteria carotis communis|Grote halsarterie die splitst in de interne en externe carotis.
+Vena jugularis interna|Veneuze afvoer uit de schedel als voortzetting van de sinus sigmoideus.
+Arteria ophthalmica|Arterie die samen met de oogzenuw door het optische kanaal loopt.
+Nervus supraorbitalis|Sensibele V1-tak die door de supraorbitale opening loopt.
 @12
 Concha nasalis inferior|Afzonderlijk gepaard bot dat onderste neusschelp vormt.
 Os hyoideum|Tongbeen dat via spieren en banden wordt opgehangen.
@@ -595,6 +1028,51 @@ Fossa temporalis|Ruimte lateraal schedel boven jukboog voor temporalis.
 Fossa infratemporalis|Ruimte onder slaapgroeve met pterygoïde spieren en V3.
 Foramen lacerum|Onregelmatige opening grotendeels gevuld met kraakbeen.
 Foramen jugulare|Opening tussen temporale en occipitale voor IX, X, XI en veneuze afvoer.
+Arcus zygomaticus|Benige brug van os zygomaticum en processus zygomaticus van os temporale.
+Collum mandibulae|Versmald deel direct onder de kaakkop.|Mandibula
+Canalis mandibulae|Kanaal in de onderkaak voor de onderste alveolaire zenuw en vaten.|Mandibula
+Nervus alveolaris inferior|V3-tak naar ondertanden via het foramen mandibulae.
+Nervus mentalis|Eindtak van de onderste alveolaire zenuw, treedt uit via foramen mentale.
+Nervus infraorbitalis|V2-tak die via de orbitabodem en infraorbitale opening naar het gezicht loopt.
+Canalis infraorbitalis|Kanaal in de orbitabodem van de bovenkaak.|Maxilla
+Foramen incisivum|Opening in het voorste harde gehemelte voor onder meer de nasopalatinale zenuw.|Maxilla
+Foramen palatinum majus|Opening van het grote palatinale kanaal posterolateraal op het harde gehemelte.|Os palatinum
+Foramina palatina minora|Kleine openingen voor zenuwen en vaten naar het zachte gehemelte.|Os palatinum
+Nervus nasopalatinus|Zenuw naar het voorste harde gehemelte door canalis incisivus.
+Processus frontalis ossis zygomatici|Craniaal jukbeenuitsteeksel dat met het voorhoofdsbeen articuleert.|Os zygomaticum
+Processus temporalis ossis zygomatici|Dorsaal jukbeenuitsteeksel dat de jukboog mede vormt.|Os zygomaticum
+Concha nasalis media|Middelste neusschelp, onderdeel van os ethmoidale.
+Concha nasalis superior|Bovenste neusschelp, onderdeel van os ethmoidale.
+Meatus nasi inferior|Neusgang onder de onderste neusschelp.
+Meatus nasi medius|Neusgang onder de middelste neusschelp.
+Meatus nasi superior|Neusgang onder de bovenste neusschelp.
+Ductus nasolacrimalis|Voert traanvocht uit de traanzak af naar de onderste neusgang.
+Corpus ossis hyoidei|Centrale lichaam van het tongbeen.|Os hyoideum
+Cornu majus ossis hyoidei|Grote, naar achter gerichte hoorn van het tongbeen.|Os hyoideum
+Cornu minus ossis hyoidei|Kleine hoorn bij overgang van tongbeenlichaam naar grote hoorn.|Os hyoideum
+Canalis opticus|Doorgang naar de oogkas voor de oogzenuw en arteria ophthalmica.
+Fissura orbitalis superior|Bovenste orbitaspleet voor onder meer CN III, IV, V1 en VI.
+Sinus frontalis|Gepaarde neusholtebijholte in het voorhoofdsbeen.
+Sinus maxillaris|Luchtgevulde bijholte in de maxilla.
+Crista galli|Mediane projectie van het zeefbeen boven lamina cribrosa.|Os ethmoideum
+Lamina perpendicularis ossis ethmoidalis|Verticale zeefbeenplaat in het benige neustussenschot.|Os ethmoideum
+Ala major ossis sphenoidalis|Grote wiggenbeenvleugel, draagt bij aan de laterale orbitawand.|Os sphenoideum
+Processus pterygoideus|Caudale uitlopers van het wiggenbeen, begrenzen de diepe aangezichtsregio.|Os sphenoideum
+Nervus olfactorius|Eerste hersenzenuw voor reuk.
+Nervus opticus|Tweede hersenzenuw voor visus.
+Nervus oculomotorius|Derde hersenzenuw voor de meeste uitwendige oogspieren.
+Nervus trochlearis|Vierde hersenzenuw naar de bovenste schuine oogspier.
+Nervus trigeminus|Vijfde hersenzenuw, belangrijkste sensibiliteit van het aangezicht.
+Nervus ophthalmicus|V1, eerste sensibele trigeminustak richting oog.
+Nervus maxillaris|V2, tweede sensibele trigeminustak richting bovenkaak.
+Nervus mandibularis|V3, derde trigeminustak, ook motorisch voor kauwspieren.
+Nervus abducens|Zesde hersenzenuw naar de laterale rechte oogspier.
+Nervus facialis|Zevende hersenzenuw voor onder meer mimiek.
+Nervus vestibulocochlearis|Achtste hersenzenuw voor gehoor en evenwicht.
+Nervus glossopharyngeus|Negende hersenzenuw, onder meer naar farynx en achterste tong.
+Nervus vagus|Tiende hersenzenuw, onder meer naar strottenhoofd en inwendige organen.
+Nervus accessorius|Elfde hersenzenuw naar SCM en trapezius.
+Nervus hypoglossus|Twaalfde hersenzenuw voor de tongmotoriek.
 @13
 Regio sternocleidomastoidea|Halsgebied over het verloop van SCM.
 Regio cervicalis anterior|Voorste halsgebied, onderverdeeld in vier driehoeken.
@@ -696,6 +1174,47 @@ Cartilago thyroidea|Groot schildvormig larynxkraakbeen.
 Cartilago cricoidea|Ringvormig kraakbeen onder schildkraakbeen.
 Epiglottis|Bladvormig kraakbeen dat luchtweg bij slikken helpt beschermen.
 Arcus zygomaticus|Benige jukboog van jukbeen en slaapbeen.
+Os hyoideum|Tongbeen waaraan supra- en infrahyoïdale spieren aanhechten.
+Protuberantia occipitalis externa|Palpabel botpunt op het achterhoofd.|Os occipitale
+Processus mastoideus|Palpabel uitsteeksel achter het oor.|Os temporale
+Mandibula|Onderkaak waarvan de onderrand de craniale halsgrens mede bepaalt.
+Processus spinosus C7|Voelbaar doornuitsteeksel van de zevende halswervel.
+Incisura jugularis sterni|Bovenste middellijninkeping van het manubrium.
+Acromion|Voelbaar lateraal schouderdak van het schouderblad.|Scapula
+Clavicula|Palpabel bot tussen sternum en schouderdak.
+Nodi lymphatici submandibulares|Lymfeklieren onder de kaak in de submandibulaire driehoek.
+Nodi lymphatici submentales|Lymfeklieren onder de kin.
+Nodi lymphatici cervicales laterales|Lymfeklieren in de laterale halsregio.
+Caput mandibulae|Gewrichtskop van de onderkaak.|Mandibula
+Fossa mandibularis|Gewrichtskom van het slaapbeen voor de kaakkop.|Os temporale
+Capsula articularis (TMJ)|Kapsel rond het kaakgewricht en de discus.
+Ligamentum sphenomandibulare|Band van spina van het wiggenbeen naar lingula mandibulae.
+Tuberculum articulare ossis temporalis|Benige voorste begrenzing van de kaakkom waar de condyl naartoe glijdt.|Os temporale
+Caput sternale musculi sternocleidomastoidei|Mediale kop van SCM vanaf het manubrium.
+Caput claviculare musculi sternocleidomastoidei|Laterale kop van SCM vanaf het mediale sleutelbeen.
+Pars orbitalis musculi orbicularis oculi|Buitenste deel van de oogkringspier voor stevig sluiten.
+Pars palpebralis musculi orbicularis oculi|Oogliddeel van de oogkringspier voor zacht sluiten.
+Pars profunda musculi masseteris|Diep deel van de kauwspier dat de mandibula helpt heffen.
+Caput superius musculi pterygoidei lateralis|Bovenste kop van de laterale vleugelspier met relatie tot kaakdiscus.
+Caput inferius musculi pterygoidei lateralis|Onderste kop van de laterale vleugelspier naar collum mandibulae.
+Musculi suprahyoidei|Vier spierparen boven het tongbeen die bij slikken en kaakopening helpen.
+Musculi infrahyoidei|Vier spierparen onder het tongbeen die tongbeen en larynx positioneren.
+Venter superior musculi omohyoidei|Bovenste buik van omohyoideus richting tongbeen.
+Venter inferior musculi omohyoidei|Onderste buik van omohyoideus richting scapula.
+Nervus mylohyoideus|Tak van n. alveolaris inferior naar mylohyoideus en voorste digastricusbuik.
+Nervus hypoglossus (C1-vezels)|Vezels uit C1 die via de tongzenuw naar geniohyoideus en thyrohyoideus lopen.
+Musculus rectus capitis anterior|Kleine prevertebrale spier van C1 naar het achterhoofdsbeen.
+Musculus rectus capitis lateralis|Spier aan de zijkant van het atlanto-occipitale gewricht.
+Truncus brachiocephalicus|Rechter hoofdstam van de aortaboog vóór splitsing in carotis communis en subclavia.
+Arcus aortae|Boog van de aorta die de hoofd- en halsarteriën voedt.
+Bifurcatio carotidis|Splitsing van de gemeenschappelijke carotis in interne en externe carotis.
+Arteria cervicalis ascendens|Tak doorgaans uit de inferieure schildklierslagader naar diepe halsspieren.
+Articulatio atlantooccipitalis|Gewricht tussen atlas en achterhoofdscondylen voor hoofdknikken.
+Protrusie mandibulae|Onderkaak naar voren bewegen.
+Retrusie mandibulae|Onderkaak terug naar achteren bewegen.
+Adductie mandibulae|Onderkaak omhoog bewegen zodat de mond sluit.
+Abductie mandibulae|Onderkaak omlaag bewegen zodat de mond opent.
+Lateroflexie (hals)|Hoofd en hals zijwaarts buigen.
 @14
 Ligamentum longitudinale anterius|Band op voorzijde wervellichamen.
 Ligamentum longitudinale posterius|Band op achterzijde wervellichamen binnen wervelkanaal.
@@ -708,4 +1227,47 @@ Discus intervertebralis|Vezelkraakbeenschijf tussen wervellichamen.
 Anulus fibrosus|Vezelige buitenring van tussenwervelschijf.
 Nucleus pulposus|Geleiachtige kern van tussenwervelschijf.
 Fovea costalis processus transversi|Gewrichtsvlak voor ribknobbel op borstwervel.
+Sinus transversus|Veneuze hersensinussen die horizontaal naar de sinus sigmoideus lopen.
+Sinus sigmoideus|S-vormige veneuze sinus die overgaat in de interne halsvene.
+Plexus lumbalis|Zenuwvlecht uit vooral L1–L4, met variabele bijdrage van T12.
+Nervus iliohypogastricus|Bovenste lumbale plexustak naar buikwand.
+Nervus ilioinguinalis|Lumbale zenuw naar liesregio en onderste buikwand.
+Nervus genitofemoralis|Lumbale zenuw die op psoas major afdaalt.
+Nervus cutaneus femoris lateralis|Sensibele zenuw naar de laterale dij.
+Nervus femoralis|Grote lumbale zenuw naar voorste bovenbeen.
+Nervus obturatorius|Lumbale zenuw die door het obturatorkanaal naar de mediale dij gaat.
+Truncus lumbosacralis|Verbinding van L4–L5 naar het sacrale plexusdeel.
+Radix posterior nervi spinalis|Sensibele wortel van een ruggenmergsegment.
+Radix anterior nervi spinalis|Motorische wortel van een ruggenmergsegment.
+Ganglion spinale|Cellichamen van sensibele neuronen in de achterwortel.
+Cornu anterius|Voorhoorn van de grijze stof met somatomotorische neuronen.
+Cornu posterius|Achterhoorn van de grijze stof voor sensorische verwerking.
+Cornu laterale|Laterale grijze-stofhoorn die vooral in thoracolumbale segmenten sympathische neuronen bevat.
+Ramus dorsalis|Gemengde achtertak van een spinale zenuw.
+Ramus ventralis|Gemengde voortak van een spinale zenuw.
+Ramus communicans albus|Bevat vooral gemyeliniseerde preganglionaire sympathische vezels.
+Ramus communicans griseus|Bevat vooral ongemyeliniseerde postganglionaire sympathische vezels.
+Medulla spinalis|Centrale zenuwstructuur in het wervelkanaal.
+Substantia grisea|Centraal gelegen ruggenmergweefsel met veel neuronen en synapsen.
+Substantia alba|Perifeer gelegen bundels van zenuwvezels in het ruggenmerg.
+Canalis centralis|Klein kanaal in de centrale grijze stof van het ruggenmerg.
+Vertebra thoracica|Borstwervel met gewrichtsvlakken voor ribben.
+Corpus vertebrae|Voorste gewichtdragende deel van een wervel.
+Arcus vertebrae|Achterste wervelboog rond het wervelgat.
+Processus spinosus|Dorsaal uitsteeksel voor spier- en ligamentaanhechtingen.
+Processus transversus|Lateraal uitsteeksel van de wervelboog.
+Processus articularis superior|Bovenste gewrichtsuitsteeksel van een wervel.
+Processus articularis inferior|Onderste gewrichtsuitsteeksel van een wervel.
+Foramen vertebrale|Opening tussen lichaam en boog die deel vormt van het wervelkanaal.
+Fovea costalis superior|Bovenste ribgewrichtsvlak op het lichaam van een thoracale wervel.
+Fovea costalis inferior|Onderste ribgewrichtsvlak op het lichaam van een thoracale wervel.
+Musculus coracobrachialis|Spier van coracoïd naar humerus; anteversie en adductie, n. musculocutaneus.
+Musculus pectoralis major|Grote borstspier; adductie en endorotatie, nn. pectorales.
+Nervus gluteus inferior|Zenuw naar gluteus maximus.
+Arteria tibialis anterior|Slagader die voorbij het enkelgewricht overgaat in a. dorsalis pedis.
+Arteria dorsalis pedis|Dorsale voetslagader, voortzetting van a. tibialis anterior.
+Extremitas sternalis|Mediaal uiteinde van de clavicula.|Clavicula
+Ligamentum coracoacromiale|Band tussen coracoïd en acromion vormt het schouderdak.
+Ramus meningeus nervi spinalis|Terugkerende sensibele tak naar wervelkanaal en meningen.
+Nervi splanchnici|Viscerale zenuwen voor autonome en viscerosensibele geleiding.
 `
