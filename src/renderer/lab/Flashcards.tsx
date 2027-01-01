@@ -13,7 +13,8 @@ import { loadWikidata,loadNerves,refLabel,type WdPack,type NervePack } from '../
 import { factFor } from '../data/learningFacts';
 import { clearStructureFlash,readStructureFlash } from './flashRequest';
 import './structureCards.css';
-interface Props { lang:Lang;boot:Bootstrap;engine:ViewerEngine;quiz:QuizData;updateQuiz:(fn:(d:QuizData)=>QuizData,immediate:boolean)=>void;onExit:()=>void }
+import { ChapterCards } from './ChapterCards';
+export interface Props { lang:Lang;boot:Bootstrap;engine:ViewerEngine;quiz:QuizData;updateQuiz:(fn:(d:QuizData)=>QuizData,immediate:boolean)=>void;onExit:()=>void }
 type Kind='name'|'region'|'origin'|'insertion'|'action'|'nerve'|'blood'|'course'|'branches'|'innervates'|'function';
 interface Card { id:string;s:Structure;kind:Kind;answer:string;source?:{name:string;url:string} }
 const words:Record<Kind,[string,string]>={name:['Identificatie','Identification'],region:['Regio','Region'],origin:['Origo','Origin'],insertion:['Insertio','Insertion'],action:['Werking','Action'],nerve:['Innervatie','Innervation'],blood:['Bloedvoorziening','Blood supply'],course:['Verloop','Course'],branches:['Vertakkingen','Branches'],innervates:['Innerveert','Innervates'],function:['Functie','Function']};
@@ -45,6 +46,7 @@ function makeCards(boot:Bootstrap,lang:Lang,wd:WdPack|null,nerves:NervePack|null
 export function Flashcards({lang,boot,engine,quiz,updateQuiz,onExit}:Props){
  const nl=lang==='nl',T=(a:string,b:string)=>nl?a:b;
  const [target,setTarget]=useState<string|null>(()=>readStructureFlash());
+ const [classic,setClassic]=useState(!!target);
  const [layer,setLayer]=useState('all'),[region,setRegion]=useState('all'),[kind,setKind]=useState('all'),[search,setSearch]=useState(''),[group,setGroup]=useState('all'),[length,setLength]=useState(20),[side,setSide]=useState('all');
  const [wd,setWd]=useState<WdPack|null>(null),[nerves,setNerves]=useState<NervePack|null>(null),[dataReady,setDataReady]=useState(false);
  const [queue,setQueue]=useState<Card[]>([]),[started,setStarted]=useState(false),[shown,setShown]=useState(false),[done,setDone]=useState(0),[visual,setVisual]=useState<'loading'|'ready'|'text'>('text');
@@ -107,10 +109,12 @@ export function Flashcards({lang,boot,engine,quiz,updateQuiz,onExit}:Props){
    else if(shown&&/^[1-4]$/.test(e.key)){e.preventDefault();grade(GRADES[Number(e.key)-1]);}
   };window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);
  },[current,shown,grade,visual,cannotIdentify]);
+ if(!classic)return <ChapterCards {...{lang,boot,engine,quiz,updateQuiz,onExit}} advanced={()=>setClassic(true)}/>;
  return <div className="quiz-panel vs-structure-cards">
   <div className="quiz-top"><h3 className="panel-title">{t(lang,'flashTitle')}</h3><button className="chip" onClick={onExit}><Icon name="close" size={14}/> {t(lang,'flashBack')}</button></div>
   <div className="quiz-body">
   {!started&&<div className="quiz-setup vs-card-setup">
+   <button className="chip" onClick={()=>setClassic(false)}>3D · Hoofdstukken</button>
    {initialName&&<div className="vs-card-target"><b>{initialName}</b><button className="chip" onClick={()=>setTarget(null)}>{T('Alle structuren','All structures')}</button></div>}
    {!target&&<>
     <label>{T('Zoek structuur','Find structure')}<input type="search" value={search} onChange={e=>setSearch(e.target.value)} placeholder={T('Latijnse of andere naam','Latin or other name')}/></label>
@@ -153,3 +157,4 @@ export function Flashcards({lang,boot,engine,quiz,updateQuiz,onExit}:Props){
   {started&&!current&&<EmptyState icon="check" title={t(lang,'flashDone')} text={done+T(" beoordeeld · "," reviewed · ")+skipped+T(" overgeslagen"," skipped")}><button className="primary" onClick={()=>setStarted(false)}>{t(lang,'doneWord')}</button></EmptyState>}
   </div></div>;
 }
+
