@@ -25,7 +25,7 @@ function read<T>(key: string, fallback: T): T {
 function write(key: string, value: unknown): void {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* storage full: the data of this session stays in memory only */ }
 }
-const dataDir = (): string => (localStorage.getItem('osteo.modelSet') === 'bodyparts3d' ? 'data-bp' : 'data');
+const dataDir = (): string => { const selected=new URLSearchParams(location.search).get('model-set'); return (selected==='bodyparts3d'||(selected!=='z-anatomy'&&localStorage.getItem('osteo.modelSet')==='bodyparts3d'))?'data-bp':'data'; };
 async function json<T>(url: string): Promise<T> {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
