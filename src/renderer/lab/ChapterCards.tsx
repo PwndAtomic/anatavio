@@ -2,6 +2,8 @@ import {useEffect,useMemo,useRef,useState} from 'react'
 import {createPortal} from 'react-dom'
 import type {Props} from './Flashcards'
 import {chapters,recap} from './chapters'
+import {extraRows} from './extraChapterCards'
+import type {Structure} from '../../shared/types'
 import {review} from './srs'
 import './chapterCards.css'
 
@@ -16,6 +18,35 @@ function shuffle<T>(list:T[]){
   ;[a[i],a[j]]=[a[j],a[i]]
  }
  return a
+}
+// Normalize common anatomical abbreviations while preserving body-region distinctions.
+const norm=(value:string)=>value.toLowerCase().replace(/^\s*(musculi|musculus|m\.|mm\.)\s+/,'').replace(/[^a-z0-9]/g,'')
+const baseTerm=(term:string)=>term.replace(/\s*\([^)]*\)\s*$/,'')
+const aliases:Record<string,string[]> = {
+ 'Musculus flexor carpi radialis':['Flexor radialis carpi'],
+ 'Musculus flexor carpi ulnaris':['Flexor ulnaris carpi'],
+ 'Musculus extensor carpi radialis longus':['Extensor radialis longus carpi'],
+ 'Musculus extensor carpi radialis brevis':['Extensor radialis brevis carpi'],
+ 'Musculus extensor carpi ulnaris':['Extensor ulnaris carpi'],
+ 'Articulatio humeri':['Articulatio glenohumeralis'],
+ 'Articulatio radiocarpalis':['Articulatio radiocarpea'],
+ 'Articulatio temporomandibularis':['Articulatio temporomandibularis'],
+ 'Musculus buccinator':['Bucinator'],
+ 'Musculus obturatorius internus':['Obturator internus'],
+ 'Musculus obturatorius externus':['Obturator externus'],
+ 'Musculi lumbricales (manus)':['Musculi lumbricales manus'],
+ 'Musculi lumbricales (pedis)':['Musculi lumbricales pedis'],
+ 'Musculi interossei dorsales (manus)':['Musculi interossei dorsales manus'],
+ 'Musculi interossei dorsales (pedis)':['Musculi interossei dorsales pedis'],
+ 'Nervus ophthalmicus':['Nervus ophtalmicus'],
+ 'Ligamentum cruciatum posterius':['Ligamentum cruciatum posterius'],
+ 'Radix posterior nervi spinalis':['Radix dorsalis'],
+ 'Radix anterior nervi spinalis':['Radix ventralis'],
+}
+const regionMatch=(s:Structure,term:string,hc:string)=>{
+ const hand=term.endsWith('(manus)'),foot=term.endsWith('(pedis)')
+ return !(hand||foot)||s.bodyPart===(hand?'membrum-superius':'membrum-inferius')||
+ (hand?/hand|manus|carp/i:/foot|pedis|tars/i).test(s.region+' '+s.latin)||(!s.bodyPart&&hc===(hand?'4':'9'))
 }
 function restore(key:string,terms:string[]):Run|null{
  try{
@@ -40,11 +71,42 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
 }){
  const all=useMemo(()=>{
   const structures=boot.layers.flatMap(l=>l.structures)
-  return chapters.flatMap(c=>c.terms.map(([term,clue])=>({
-   term,clue,hc:c.id,s:structures.find(s=>s.layer===c.layer&&s.latin===term)
-  })))
+  const rows: {hc:string;term:string;clue:string;parent?:string}[]=chapters.flatMap(c=>c.terms.map(([term,clue])=>({term,clue,hc:c.id})))
+  let section='3'
+  for(const line of extraRows.trim().split('\n')){
+   if(line.startsWith('@')){section=line.slice(1);continue}
+   const [term,clue,parent]=line.split('|')
+   if(term&&clue)rows.push({hc:section,term,clue,parent})
+  }
+  // Individually identify all metacarpals/metatarsals and phalanges.
+  for(const [hc,part,latin] of [['3','hand','manus'],['8','voet','pedis']]){
+   const digits=['primum','secundum','tertium','quartum','quintum']
+   const romans=['I','II','III','IV','V']
+   for(let i=0;i<5;i++){
+    const s=structures.find(s=>s.layer==='skeleton'&&norm(s.latin)===norm('Os '+digits[i]+' '+(hc==='3'?'metacarpi':'metatarsi')))
+    rows.push({hc,term:'Os '+(hc==='3'?'metacarpale ':'metatarsale ')+romans[i],clue:(part==='hand'?'Middenhandsbeen':'Middenvoetsbeen')+' van straal '+romans[i]+'.'})
+    if(s)aliases[rows[rows.length-1].term]=[s.latin]
+    for(const level of ['proximalis','media','distalis']){
+     if(i===0&&level==='media')continue
+     const term='Phalanx '+level+' '+romans[i]+' ('+latin+')'
+     rows.push({hc,term,clue:(level==='proximalis'?'Basis':level==='media'?'Midden':'Eind')+'kootje van '+part+'straal '+romans[i]+'.'})
+     aliases[term]=['Phalanx '+level+' '+digits[i]+' digitorum '+latin]
+    }
+   }
+  }
+  const seen=new Set<string>()
+  return rows.filter(r=>{const key=r.hc+'|'+r.term;if(seen.has(key))return false;seen.add(key);return true}).map(r=>{
+   const terms=[r.term,...(r.term.endsWith('(manus)')||r.term.endsWith('(pedis)')||r.parent?[baseTerm(r.term)]:[]),...(aliases[r.term]||[])].map(norm)
+   const m=r.parent&&boot.landmarks.find(l=>norm(l.structureLatin)===norm(r.parent!)&&terms.includes(norm(l.latin)))
+   const s=m?structures.find(s=>norm(s.latin)===norm(m.structureLatin)&&boot.landmarkAnchors[m.id+'@'+s.id]):
+    r.parent?undefined:structures.find(s=>terms.includes(norm(s.latin))&&regionMatch(s,r.term,r.hc))
+   return {...r,s,marker:m&&s?m.id+'@'+s.id:undefined}
+  })
  },[boot])
- const deck=all.filter(c=>hc==='all'||(hc==='14'?recap.includes(c.term):hc===c.hc))
+ const deck=useMemo(()=>{
+  const selected=all.filter(c=>hc==='all'||(hc==='14'?(c.hc==='14'||recap.includes(c.term)||['Musculus pectoralis major','Nervus gluteus inferior','Arteria tibialis anterior','Radix posterior nervi spinalis','Ligamentum coracoacromiale','Plexus lumbalis','Nervus spinalis','Sinus transversus','Sinus sigmoideus','Extremitas sternalis'].includes(c.term)):hc===c.hc))
+  return [...new Map(selected.slice().reverse().map(c=>[c.term,c])).values()].reverse()
+ },[all,hc])
  const terms=deck.map(c=>c.term)
  const key='anatavio.study.v1.'+hc+(quizMode?'.quiz':'.flip')
  const [run,save]=useState(()=>restore(key,terms))
@@ -55,8 +117,9 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
  const current=active&&run?deck.find(c=>c.term===run.order[run.index]):undefined
  const s=current?.s
  const back=shown||!!run?.picked
- const options=useMemo(()=>current?shuffle([current.term,...shuffle(all.filter(c=>c.hc===current.hc&&c!==current)).slice(0,3).map(c=>c.term)]):[],[current,all])
- const frame=s?.id+'/'+angle+'/'+context
+ const options=useMemo(()=>current?shuffle([current.term,...shuffle([...new Set(all.filter(c=>c.hc===current.hc&&c.term!==current.term).map(c=>c.term))]).slice(0,3)]):[],[current,all])
+ const marker=current?.marker
+ const frame=s?.id+'/'+(marker||'')+'/'+angle+'/'+context
  const url=s&&image?.key!==frame?undefined:s?image?.url:null
  useEffect(()=>{
   if(!s)return
@@ -65,15 +128,39 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
    try{
     if(!boot.layers.some(l=>l.id===s.layer&&l.status==='ready'))throw Error()
     await engine.ensureLayer(s.layer)
+    if(s.members?.length)await Promise.all(boot.layers.filter(l=>l.status==='ready'&&l.structures.some(x=>s.members?.includes(x.id))).map(l=>engine.ensureLayer(l.id)))
     if(!alive)return
-    if(!engine.hasEntry(s.id))throw Error()
+    if(!engine.hasEntry(s.id)&&!s.members?.some(id=>engine.hasEntry(id)))throw Error()
     const size=Math.min(1024,Math.round(Math.max(innerWidth,innerHeight)*devicePixelRatio))
-    paint({key:frame,url:engine.renderStudyCard(s.id,angle,context,size)})
+    if(marker){
+     // Use actual projected atlas markers; never substitute a guessed location.
+     const directions=[angle,angle+90,angle+180,angle+270]
+     for(const a of directions){
+      const rad=a*Math.PI/180
+      const view=engine.atlasView(s.id,[Math.sin(rad),0.14,Math.cos(rad)],size)
+      const point=view?.points.find(p=>p.key===marker)
+      if(!view||!point)continue
+      const img=new Image()
+      img.src=view.url
+      await img.decode()
+      if(!alive)return
+      const canvas=document.createElement('canvas')
+      canvas.width=canvas.height=size
+      const ctx=canvas.getContext('2d')
+      if(!ctx)break
+      ctx.drawImage(img,0,0,size,size)
+      ctx.beginPath();ctx.arc(point.x,point.y,size*.018,0,Math.PI*2)
+      ctx.fillStyle='#c8443b';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=size*.005;ctx.stroke()
+      paint({key:frame,url:canvas.toDataURL('image/png')})
+      return
+     }
+     paint({key:frame,url:null})
+    }else paint({key:frame,url:engine.renderStudyCard(s.id,angle,context,size)})
    }catch{if(alive)paint({key:frame,url:null})}
   }
   void render()
   return ()=>{alive=false}
- },[s,frame,engine,angle,context,boot])
+ },[s,frame,engine,angle,context,boot,marker])
  function commit(r:Run){
   save(r)
   try{localStorage.setItem(key,JSON.stringify(r))}
@@ -91,8 +178,9 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
   if(!current||!run||run.picked)return
   const ok=term===current.term
   if(s){
+   const id=marker?'fc.landmark.'+marker:s.id
    const now=Date.now()
-   updateQuiz(d=>({...d,srs:{...d.srs,[s.id]:review(d.srs[s.id],ok?'good':'again',now)}}),true)
+   updateQuiz(d=>({...d,srs:{...d.srs,[id]:review(d.srs[id],ok?'good':'again',now)}}),true)
   }
   reset()
   commit({...run,miss:ok?run.miss:[...run.miss,current.term],index:run.index+(quizMode?0:1),picked:quizMode?term:''})
@@ -124,7 +212,7 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
  <h1>{finished&&run? (run.index-run.miss.length)+' van '+run.index+' goed':'Wat herken je?'}</h1>
  <select aria-label="Hoofdstuk" value={hc} onChange={e=>select(e.target.value)}>{decks.map(d=><option key={d.id} value={d.id}>{title(d.id)}</option>)}</select>
  <div className="ac-row">{['Flashcards','Quiz'].map((l,i)=><button key={l} aria-pressed={quizMode===!!i} onClick={()=>mode(!!i)}>{l}</button>)}</div>
- <p>{deck.length} kaarten · {quizMode?'Kies de juiste Latijnse term uit vier opties.':'Zeg de naam hardop en draai de kaart om. Beoordeel daarna jezelf.'}</p>
+ <p>{deck.length} kaarten · {deck.filter(c=>c.s).length} gekoppeld aan atlas · {quizMode?'Kies de juiste Latijnse term uit vier opties.':'Zeg de naam hardop en draai de kaart om. Beoordeel daarna jezelf.'}</p>
  {run&&!finished&&<button className="ac-main" onClick={()=>start(true)}>Hervat bij kaart {run.index+1} van {run.order.length}</button>}
  {finished&&run&&run.miss.length>0&&<button className="ac-main" onClick={()=>begin(run.miss)}>Herhaal fouten ({run.miss.length})</button>}
  <button className={run?'':'ac-main'} onClick={()=>{if(!run||finished||confirm('Huidige ronde vervangen?'))begin(terms)}}>{run?'Nieuwe ronde':'Start'}</button>
@@ -147,9 +235,9 @@ function Session({boot,engine,advanced,updateQuiz,onExit,hc,select,quizMode,mode
  <small>{title(current.hc)}</small>
  <h2>{quizMode?'Welke term past?':'Benoem de structuur'}</h2>
  <div className="ac-picture" onClick={()=>{if(!quizMode&&url!==undefined)flip(true)}}>
- {url?<img draggable={false} src={url} alt="Benoem de rood gemarkeerde structuur"/>:url===null?<p>{current.clue}</p>:<p role="status">3D-model laden…</p>}
+ {url?<img draggable={false} src={url} alt="Benoem de rood gemarkeerde structuur"/>:url===null?<div><small>Tekstkaart</small><p>{current.clue}</p></div>:<p role="status">3D-model laden…</p>}
  </div>
- {url&&<div className="ac-row"><button disabled={back} onClick={()=>turn((angle+270)%360)}>↶ 90°</button><button disabled={back} aria-pressed={context} onClick={()=>toggle(!context)}>Context</button><button disabled={back} onClick={()=>turn((angle+90)%360)}>90° ↷</button></div>}
+ {url&&<div className="ac-row"><button disabled={back} onClick={()=>turn((angle+270)%360)}>↶ 90°</button>{!marker&&<button disabled={back} aria-pressed={context} onClick={()=>toggle(!context)}>Context</button>}<button disabled={back} onClick={()=>turn((angle+90)%360)}>90° ↷</button></div>}
  {quizMode?<div className="ac-options">{options.map(t=><button key={t} lang="la" disabled={back||url===undefined} onClick={()=>answer(t)}>{t}</button>)}</div>:
  <button className="ac-main" disabled={back||url===undefined} onClick={()=>flip(true)}>Omdraaien · tik of veeg</button>}
  </section>
