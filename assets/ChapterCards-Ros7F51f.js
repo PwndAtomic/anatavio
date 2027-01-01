@@ -1,4 +1,4 @@
-import{r as k,j as e,a as he}from"./react-Z-BhPVP8.js";import{r as be}from"./srs-dgxpw4pC.js";import{a3 as ke,a1 as fe,a0 as we}from"./index-BE3LesB9.js";import{W as xe,p as je,A as Me,i as ze,e as ye,r as Ve,s as Ce,P as Se,D as ce,H as Ae,O as Ne,w as Oe,u as Le,v as Pe,x as De,y as Ie,z as Te,a2 as Be,n as me,Y as Re,c as oe,ab as Ge,V as H,d as pe,o as Fe,X as le}from"./three-tAfW30x0.js";const ge=[["Arm en hand · botten","skeleton",`
+import{r as k,j as e,a as he}from"./react-Z-BhPVP8.js";import{r as be}from"./srs-dgxpw4pC.js";import{a5 as ke,a2 as fe,a1 as we}from"./index-BKR6wO76.js";import{W as xe,p as je,A as Me,i as ze,e as ye,r as Ve,s as Ce,P as Se,D as ce,H as Ae,O as Ne,w as Oe,u as Le,v as Pe,x as De,y as Ie,z as Te,a2 as Be,n as me,Y as Re,c as oe,ab as Ge,V as H,d as pe,o as Fe,X as le}from"./three-tAfW30x0.js";const ge=[["Arm en hand · botten","skeleton",`
 Clavicula|S-vormig bot tussen sternum en acromion.
 Scapula|Plat, driehoekig bot met een spina en een cavitas glenoidalis.
 Humerus|Lang bot dat schouder en elleboog verbindt.
