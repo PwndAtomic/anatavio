@@ -1,5 +1,7 @@
 https://pwndatomic.github.io/anatavio/
 https://pwndatomic.github.io/anatavio/nl/
+https://pwndatomic.github.io/anatavio/flashcards/
+https://pwndatomic.github.io/anatavio/nl/flashcards/
 https://pwndatomic.github.io/anatavio/learn/
 https://pwndatomic.github.io/anatavio/nl/anatomie/
 https://pwndatomic.github.io/anatavio/learn/skeletal-system/
