@@ -53,7 +53,7 @@ No Latin name found (English name shown): none
 No Latin name found (English name shown): none
 
 ## body parts: planes {"atlasBottom":1.533,"t1Top":1.453,"t12Bottom":1.112,"sacrumTop":0.981,"pelvisBottom":0.797,"ribHalf":0.142}
-Counts: {"caput":889,"collum":280,"thorax":575,"abdomen":278,"pelvis":169,"membrum-superius":825,"membrum-inferius":879}; without part: 0
+Counts: {"caput":891,"collum":280,"thorax":575,"abdomen":278,"pelvis":169,"membrum-superius":823,"membrum-inferius":879}; without part: 0
 
 ## joints (virtual): 132 entries made of existing parts; 20 joint collections skipped
 - Fibrous joints: no parts (no meshes in the collection and no bones in joint-bones.json)
