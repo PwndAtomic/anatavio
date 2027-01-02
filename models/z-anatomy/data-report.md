@@ -1,4 +1,4 @@
-# Z-Anatomy data (2027-01-01)
+# Z-Anatomy data (2027-01-02)
 
 NOTE: skeleton-extra.glb is missing; the layer skeleton stays empty.
 
